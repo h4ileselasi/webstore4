@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SquareFit — Clothing</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Top Nav (ultra-narrow, square, Lucide icons) -->
+    <header class="nav">
+      <div class="nav__brand">SquareFit</div>
+      <nav class="nav__links" id="nav-links">
+        <a href="#hero" class="nav__link"
+          ><i data-lucide="home"></i><span>Home</span></a
+        >
+        <a href="#contact" class="nav__link"
+          ><i data-lucide="phone"></i><span>Contact</span></a
+        >
+        <button
+          class="nav__link cart-btn"
+          id="cart-icon"
+          aria-label="Open cart">
+          <i data-lucide="shopping-cart"></i>
+          <span id="cart-count" class="cart-count">0</span>
+        </button>
+      </nav>
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </header>
+
+    <!-- HERO with connecting-dot particles -->
+    <section id="hero" class="hero">
+      <div id="tsparticles"></div>
+      <div class="hero__content">
+        <h1>Sharp Lines. Bold Fits.</h1>
+        <p>Minimal, boxy silhouettes for modern wardrobes.</p>
+        <a href="#shop" class="btn btn--primary">Shop Collection</a>
+      </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section id="best" class="section">
+      <div class="section__head">
+        <h2>Best Sellers</h2>
+      </div>
+      <div class="grid products">
+        <!-- Card 1 -->
+        <article class="card product-card">
+          <img
+            src="images/764235TTVF93364_X.avif"
+            alt="Boxy Tee - Onyx"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Boxy Tee — Onyx</h3>
+            <p class="price">$45</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Boxy Tee — Onyx"
+              data-price="45"
+              data-image="images/764235TTVF93364_X.avif">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card product-card">
+          <img
+            src="images\767877TSV889374_Z.avif"
+            alt="Zip Hoodie - Slate"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Zip Hoodie — Slate</h3>
+            <p class="price">$85</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Zip Hoodie — Slate"
+              data-price="85"
+              data-image="images\767877TSV889374_Z.avif">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <img
+            src="images\767877TSVR39012_Y (1).avif"
+            alt="Boxy Tee - Onyx"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Boxy Tee — Onyx</h3>
+            <p class="price">$45</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Boxy Tee — Onyx"
+              data-price="45"
+              data-image="images\767877TSVR39012_Y (1).avif">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <img
+            src="images\Thumbnail-814161TNW655760_Y.avif"
+            alt="Boxy Tee - Onyx"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Boxy Tee — Onyx</h3>
+            <p class="price">$45</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Boxy Tee — Onyx"
+              data-price="45"
+              data-image="images\Thumbnail-814161TNW655760_Y.avif">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card product-card">
+          <img
+            src="images\Thumbnail-826385TSVO31083_Y.avif"
+            alt="Straight Pants - Ash"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Straight Pants — Ash</h3>
+            <p class="price">$70</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Straight Pants — Ash"
+              data-price="70"
+              data-image="images\Thumbnail-826385TSVO31083_Y.avif">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card product-card">
+          <img
+            src="images\Thumbnail-850345TTVB61035_X.avif"
+            alt="Six-Panel Cap - Ivory"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Six-Panel Cap — Ivory</h3>
+            <p class="price">$30</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Six-Panel Cap — Ivory"
+              data-price="30"
+              data-image="images\Thumbnail-850345TTVB61035_X.avif">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Shop -->
+    <section id="shop" class="section">
+      <div class="section__head">
+        <h2>Shop New Arrivals</h2>
+      </div>
+      <div class="grid products">
+        <article class="card product-card">
+          <img
+            src="images\Thumbnail-838672TSW725002_Y.avif"
+            alt="Boxy Tee - Ivory"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Boxy Tee — Ivory</h3>
+            <p class="price">$45</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Boxy Tee — Ivory"
+              data-price="45"
+              data-image="images\Thumbnail-838672TSW725002_Y.avif">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <img
+            src="images\Thumbnail-844891TSWB29501_Y.avif"
+            alt="Pullover Hoodie - Coal"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Pullover Hoodie — Coal</h3>
+            <p class="price">$80</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Pullover Hoodie — Coal"
+              data-price="80"
+              data-image="images\Thumbnail-844891TSWB29501_Y.avif">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <img
+            src="images\JPGSHOE.jpg"
+            alt="Work Jacket - Graphite"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Work Jacket — Graphite</h3>
+            <p class="price">$120</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Work Jacket — Graphite"
+              data-price="120"
+              data-image="images\JPGSHOE.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <img
+            src="images\Thumbnail-850345TTVB61035_X.avif"
+            alt="Tote Bag - Black"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Tote Bag — Black</h3>
+            <p class="price">$35</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Tote Bag — Black"
+              data-price="35"
+              data-image="images\Thumbnail-850345TTVB61035_X.avif">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <img
+            src="images\Thumbnail-850353TTVG26399_X.avif"
+            alt="Work Jacket - Graphite"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Work Jacket — Graphite</h3>
+            <p class="price">$120</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Work Jacket — Graphite"
+              data-price="120"
+              data-image="images\Thumbnail-850353TTVG26399_X.avif">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <img src="images\JPGSHOE2.jpg" alt="addidas" class="product-img" />
+          <div class="product-body">
+            <h3>addidas</h3>
+            <p class="price">$120</p>
+            <button
+              class="btn add-to-cart"
+              data-name="addidas"
+              data-price="120"
+              data-image="images\JPGSHOE2.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <img
+            src="images\41zonRyJRSL._SL1000_.jpg"
+            alt="Work Jacket - Graphite"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Work Jacket — Graphite</h3>
+            <p class="price">$120</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Work Jacket — Graphite"
+              data-price="120"
+              data-image="images\41zonRyJRSL._SL1000_.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <img
+            src="images\Thumbnail-850345TTVB61035_X.avif"
+            alt="shoe"
+            class="product-img" />
+          <div class="product-body">
+            <h3>shoe</h3>
+            <p class="price">$120</p>
+            <button
+              class="btn add-to-cart"
+              data-name="shoe"
+              data-price="120"
+              data-image="images\Thumbnail-850345TTVB61035_X.avif">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <img
+            src="images/jacket1.jpg"
+            alt="Work Jacket - Graphite"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Work Jacket — Graphite</h3>
+            <p class="price">$120</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Work Jacket — Graphite"
+              data-price="120"
+              data-image="images/jacket1.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <img
+            src="images/jacket1.jpg"
+            alt="Work Jacket - Graphite"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Work Jacket — Graphite</h3>
+            <p class="price">$120</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Work Jacket — Graphite"
+              data-price="120"
+              data-image="images/jacket1.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <img
+            src="images/jacket1.jpg"
+            alt="Work Jacket - Graphite"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Work Jacket — Graphite</h3>
+            <p class="price">$120</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Work Jacket — Graphite"
+              data-price="120"
+              data-image="images/jacket1.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <img
+            src="images/jacket1.jpg"
+            alt="Work Jacket - Graphite"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Work Jacket — Graphite</h3>
+            <p class="price">$120</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Work Jacket — Graphite"
+              data-price="120"
+              data-image="images/jacket1.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact (Lucide icons) -->
+    <section id="contact" class="section contact">
+      <div class="section__head">
+        <h2>Contact</h2>
+      </div>
+      <div class="grid contact-grid">
+        <div class="contact-item">
+          <i data-lucide="phone"></i>
+          <div>
+            <h4>Phone</h4>
+            <p>+233 54 882 9295</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i data-lucide="mail"></i>
+          <div>
+            <h4>Email</h4>
+            <p>hello@squarefit.shop</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i data-lucide="map-pin"></i>
+          <div>
+            <h4>Location</h4>
+            <p>Accra, Ghana</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i data-lucide="instagram"></i>
+          <div>
+            <h4>Instagram</h4>
+            <p>@squarefit.gh</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Checkout Sidebar -->
+    <aside id="checkout-sidebar" class="checkout">
+      <div class="checkout__head">
+        <h3>Your Cart</h3>
+        <button id="close-checkout" class="close-btn" aria-label="Close cart">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div id="cart-items" class="checkout__list">
+        <p>Your cart is empty</p>
+      </div>
+      <div class="checkout__footer">
+        <div class="checkout__total">
+          Total: $<span id="cart-total">0</span>
+        </div>
+        <button id="whatsapp-checkout" class="btn btn--primary">
+          Checkout via WhatsApp
+        </button>
+      </div>
+    </aside>
+
+    <!-- Cart Popup -->
+    <div id="cart-popup" class="popup">Item added to cart!</div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="app.js"></script>
+  </body>
+</html>
